@@ -1,0 +1,23 @@
+{
+    "A1": {
+        "packages_delivered": 7,
+        "total_distance": 350.84,
+        "efficiency": 50.12
+    },
+    "A2": {
+        "packages_delivered": 0,
+        "total_distance": 0.0,
+        "efficiency": 0
+    },
+    "A3": {
+        "packages_delivered": 0,
+        "total_distance": 0.0,
+        "efficiency": 0
+    },
+    "A99": {
+        "packages_delivered": 3,
+        "total_distance": 83.64,
+        "efficiency": 27.88
+    },
+    "best_agent": "A99"
+}

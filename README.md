@@ -103,6 +103,5 @@ Total Distance: 164.66
 ✔ No dependencies  
 ✔ Deterministic results  
 ✔ Production-style structure  
-Satyam Kushwaha  
-Full Stack Python Developer  
-Python • Django • REST APIs • React
+   
+ 
